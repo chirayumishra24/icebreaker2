@@ -122,11 +122,11 @@ function CameraRig({ currentStep, islands }) {
   useFrame(() => {
     const island = islands[currentStep];
     if (island) {
-      const goalX = island.position[0];
-      const goalZ = island.position[2] + 10;
+      const goalX = island.position[0] - 4;
+      const goalZ = island.position[2] + 12;
       target.current.lerp(new THREE.Vector3(goalX, 6, goalZ), 0.02);
       camera.position.lerp(target.current, 0.04);
-      camera.lookAt(island.position[0], 1, island.position[2]);
+      camera.lookAt(island.position[0] - 5, 2, island.position[2] - 1);
     }
   });
 

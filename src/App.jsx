@@ -95,15 +95,17 @@ function App() {
           </button>
         </div>
 
-        <div style={{ padding: '1rem 1.5rem', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', flex: 1, overflowY: 'auto' }}>
-          <AnimatePresence mode="wait">
-            {currentStep === 0 && <Welcome key="step0" nextStep={nextStep} />}
-            {currentStep === 1 && <WarmUp key="step1" nextStep={nextStep} prevStep={prevStep} />}
-            {currentStep === 2 && <Introduction key="step2" nextStep={nextStep} prevStep={prevStep} />}
-            {currentStep === 3 && <Demonstration key="step3" nextStep={nextStep} prevStep={prevStep} />}
-            {currentStep === 4 && <StudentParticipation key="step4" nextStep={nextStep} prevStep={prevStep} />}
-            {currentStep === 5 && <Closure key="step5" prevStep={prevStep} />}
-          </AnimatePresence>
+        <div style={{ padding: '1rem 5%', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', justifyContent: 'center', flex: 1, overflowY: 'auto' }}>
+          <div style={{ width: '100%', maxWidth: '650px', marginLeft: 'max(1rem, 5vw)' }}>
+            <AnimatePresence mode="wait">
+              {currentStep === 0 && <Welcome key="step0" nextStep={nextStep} />}
+              {currentStep === 1 && <WarmUp key="step1" nextStep={nextStep} prevStep={prevStep} />}
+              {currentStep === 2 && <Introduction key="step2" nextStep={nextStep} prevStep={prevStep} />}
+              {currentStep === 3 && <Demonstration key="step3" nextStep={nextStep} prevStep={prevStep} />}
+              {currentStep === 4 && <StudentParticipation key="step4" nextStep={nextStep} prevStep={prevStep} />}
+              {currentStep === 5 && <Closure key="step5" prevStep={prevStep} />}
+            </AnimatePresence>
+          </div>
         </div>
       </div>
     </div>
